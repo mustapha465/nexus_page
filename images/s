@@ -1,0 +1,195 @@
+.section {
+  padding: 50px 20px;
+  max-width: 1000px;
+  border-radius: 0px;
+  margin: auto;
+}
+
+.section img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.services .service {
+  background-color: white;
+
+  margin-bottom: 20px;
+  border-left: 10px solid #ff7124;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.services .service h3 {
+  color: #20e86d;
+  margin-bottom: 10px;
+}
+
+.gallery .images {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+}
+
+.gallery img {
+  width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.contact-form {
+  flex: 1;
+  min-width: 280px;
+}
+
+.contact-form label {
+  display: block;
+  margin: 10px 0 5px;
+}
+
+.form-input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+}
+
+.form-button {
+  background-color: #00bcd4;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.form-button:hover {
+  background-color: #0097a7;
+}
+
+.contact-info {
+  flex: 1;
+  min-width: 280px;
+  margin-top: 20px;
+}
+
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Nexus | Home</title>
+        <link rel="stylesheet" href="nexus.css">
+    </head>
+ <!-- 
+    
+        Navigation
+        Hero
+        About
+        Service
+        gallery
+        Contact info (form, address, opening hours)
+        Footer
+    
+    
+    -->
+
+    <body>
+        <header>
+              <!-- Navigation -->
+            <nav>
+                <img class="logo" src="images/nexus-logo.jpeg">
+                <ul>
+                    <li>Home</li>
+                    <li>About</li>
+                    <li>Service</li>
+                    <li>Contact</li>
+                </ul>
+            </nav>
+            
+             <!-- Hero -->
+        <div class="hero">
+            <h1>Welcome to <br><span> The Nexus Space<br></span> Kaduna</h1>
+            <p>
+                Tech Ecosystem | Workspace | Restaurant
+            </p>
+        </div>
+        </header>
+
+        
+
+            <section class="section gallery">
+                <!--Gallery-->
+                <div class="images">
+                    <img src="images/n1.jpeg">
+                    <img src="images/n2.jpeg">
+                    <img src="images/n3.jpeg">
+                    <img src="images/n4.jpeg">
+                    <img src="images/n5.jpeg">
+                    
+                </div>
+
+            </section>
+
+
+             <!--  Contact info (form, address, opening hours) -->
+               <section class="contact info">
+                 <div class="">
+                <form action="" class="contact-form">
+                    <div>
+                        <label for="fullname">Full name</label>
+                        <input type="text" class="form-input" id="fullname">
+                    </div>
+                    <div>
+                        <label for="email">Email</label>
+                        <input type="email" class="form-input" id="email">
+                    </div>
+                    <div>
+                        <label for="phone">Phone number</label>
+                        <input type="tel" class="form-input" id="phone">
+                    </div>
+                    <div>
+                        <label for="message">Your message</label>
+                        <textarea class="form-input" id="message"></textarea>
+                    </div>
+                    <button class="form-button" type="submit">Send message</button>
+                </form>
+
+                <div>
+                    <div class="contact-info">
+                        <h4>Opening Hours</h4>
+                        <p>
+                            Monday -- 9am - 5pm<br>
+                            Tuesday -- 9am - 5pm<br>
+                            Wednesday -- 9am - 5pm<br>
+                            Thurday -- 9am - 5pm<br>
+                            Friday -- 9am - 5pm<br>
+                            Saturday -- 9am - 3pm<br>
+                            Sunday -- 12pm - 3pm<br>
+                        </p>
+                    </div>
+
+                    <div class="contact-info">
+                        <p>The Nexus Hub, 08 Bida Road, off Yakubu Gowon Way Kaduna</p>
+                    </div>
+                </div>
+            </div>
+                
+               </section>
+
+
+                <footer>
+            <p>&copy; 2025 Nexus Hub. All rights reserved.</p>
+            <p>Follow us on social media:
+                <a href="https://twitter.com/nexushub" target="_blank">Twitter</a> |
+                <a href="https://facebook.com/nexushub" target="_blank">Facebook</a> |
+                <a href="https://instagram.com/nexushub" target="_blank">Instagram</a>
+            </p>
+        </footer>
+
+        </main>
+    </body>
+</html>
